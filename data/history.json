@@ -6392,5 +6392,44 @@
         "reason": "车牌识别SDK覆盖多移动平台，集成度高，实用性强"
       }
     ]
+  },
+  {
+    "date": "2026-12-22",
+    "type": "daily",
+    "count": 4,
+    "repos": [
+      {
+        "id": 1502932759,
+        "full_name": "tt-a1i/html-canvas",
+        "html_url": "https://github.com/tt-a1i/html-canvas",
+        "stars": 267,
+        "score": 4,
+        "reason": "本地HTML原型对比与AI反馈工具，对前端开发实用"
+      },
+      {
+        "id": 1504098501,
+        "full_name": "zhu-j-faceonlive/Chotu-TTS",
+        "html_url": "https://github.com/zhu-j-faceonlive/Chotu-TTS",
+        "stars": 239,
+        "score": 4,
+        "reason": "1MB流式TTS，离线高速，适合语音Agent与边缘设备"
+      },
+      {
+        "id": 1503146728,
+        "full_name": "nishant-Tiwari24/notype",
+        "html_url": "https://github.com/nishant-Tiwari24/notype",
+        "stars": 222,
+        "score": 4,
+        "reason": "Mac免费本地语音听写工具，隐私友好且实用"
+      },
+      {
+        "id": 1502715236,
+        "full_name": "GloriousEggroll/openbnet",
+        "html_url": "https://github.com/GloriousEggroll/openbnet",
+        "stars": 221,
+        "score": 4,
+        "reason": "Linux开源Battle.net客户端，由知名开发者维护，实用"
+      }
+    ]
   }
 ]
