@@ -6524,5 +6524,36 @@
         "reason": "iOS 内嵌 Go MITM 代理，简洁实用"
       }
     ]
+  },
+  {
+    "date": "2026-12-26",
+    "type": "daily",
+    "count": 3,
+    "repos": [
+      {
+        "id": 1510691550,
+        "full_name": "fursonek/smooth",
+        "html_url": "https://github.com/fursonek/smooth",
+        "stars": 3576,
+        "score": 4,
+        "reason": "Rust 编写的 Windows 11 桌面栏与窗口切换器，实用但受众限于 Windows 用户"
+      },
+      {
+        "id": 1510687439,
+        "full_name": "Abomination81/magic-scraper",
+        "html_url": "https://github.com/Abomination81/magic-scraper",
+        "stars": 557,
+        "score": 4,
+        "reason": "本地 Python 爬虫工具，支持 MCP 与断点续采，实用性强"
+      },
+      {
+        "id": 1509376024,
+        "full_name": "cyriltovena/leech",
+        "html_url": "https://github.com/cyriltovena/leech",
+        "stars": 374,
+        "score": 4,
+        "reason": "macOS 磁盘清理与构建缓存管理工具，开发者日常实用"
+      }
+    ]
   }
 ]
