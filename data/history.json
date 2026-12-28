@@ -6586,5 +6586,52 @@
         "reason": "开源无屏手环硬件+固件+SDK，对嵌入式/健康数据开发者有实用价值"
       }
     ]
+  },
+  {
+    "date": "2026-12-28",
+    "type": "daily",
+    "count": 5,
+    "repos": [
+      {
+        "id": 1511877451,
+        "full_name": "context-dot-dev/blood-browser",
+        "html_url": "https://github.com/context-dot-dev/blood-browser",
+        "stars": 3582,
+        "score": 4,
+        "reason": "单文件无头浏览器，集成HTML/Markdown/截图和多种自动化协议，对自动化测试有实际价值"
+      },
+      {
+        "id": 1511896409,
+        "full_name": "Keven-Crick/esp32-space-observatory",
+        "html_url": "https://github.com/Keven-Crick/esp32-space-observatory",
+        "stars": 375,
+        "score": 4,
+        "reason": "ESP32接收卫星信号的完整固件与解码器，硬件黑客和公民科学实用项目"
+      },
+      {
+        "id": 1511521243,
+        "full_name": "AliSharjeell/BUADive",
+        "html_url": "https://github.com/AliSharjeell/BUADive",
+        "stars": 336,
+        "score": 4,
+        "reason": "Rust编写的Windows计算机使用代理，支持语音打断，本地优先，实用性强"
+      },
+      {
+        "id": 1511365637,
+        "full_name": "rammcodes/rust-studio",
+        "html_url": "https://github.com/rammcodes/rust-studio",
+        "stars": 296,
+        "score": 4,
+        "reason": "Rust版Screen Studio替代品，屏幕录制与视频编辑，开发者演示实用"
+      },
+      {
+        "id": 1513749387,
+        "full_name": "DoneitP1/DepBisect",
+        "html_url": "https://github.com/DoneitP1/DepBisect",
+        "stars": 254,
+        "score": 4,
+        "reason": "用delta-debugging定位破坏测试的依赖更新组合，Python开发者调试实用工具"
+      }
+    ]
   }
 ]
