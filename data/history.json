@@ -6720,5 +6720,68 @@
         "reason": "Star排名自动入选（AI未评分）"
       }
     ]
+  },
+  {
+    "date": "2026-12-30",
+    "type": "daily",
+    "count": 7,
+    "repos": [
+      {
+        "id": 1514856878,
+        "full_name": "WindySha/WinDroid",
+        "html_url": "https://github.com/WindySha/WinDroid",
+        "stars": 723,
+        "score": 4,
+        "reason": "在Android应用中免root原生运行Windows 10 Mobile ARM64，技术含量高且有实用价值。"
+      },
+      {
+        "id": 1515219904,
+        "full_name": "SandAI-org/MAGI-2",
+        "html_url": "https://github.com/SandAI-org/MAGI-2",
+        "stars": 715,
+        "score": 4,
+        "reason": "开源音视频生成模型的推理代码，对AI视频开发者有实际参考价值。"
+      },
+      {
+        "id": 1515525498,
+        "full_name": "every-app/openhawk",
+        "html_url": "https://github.com/every-app/openhawk",
+        "stars": 534,
+        "score": 4,
+        "reason": "开源PostHog替代品，支持自托管和错误追踪，对需要分析工具的团队有价值。"
+      },
+      {
+        "id": 1513304641,
+        "full_name": "Itskorrah/system-lens",
+        "html_url": "https://github.com/Itskorrah/system-lens",
+        "stars": 421,
+        "score": 4,
+        "reason": "本地优先的Windows系统优化工具，变更前展示、可解释，实用且透明。"
+      },
+      {
+        "id": 1514781827,
+        "full_name": "kevinzhow/mili-tts",
+        "html_url": "https://github.com/kevinzhow/mili-tts",
+        "stars": 396,
+        "score": 4,
+        "reason": "纯Rust+GGUF的中文神经语音合成，轻量且可本地部署，实用。"
+      },
+      {
+        "id": 1516434041,
+        "full_name": "s-kris/transfuse",
+        "html_url": "https://github.com/s-kris/transfuse",
+        "stars": 368,
+        "score": 4,
+        "reason": "1.7MB跨平台API客户端，支持导入Postman/Bruno集合，轻量实用。"
+      },
+      {
+        "id": 1515187651,
+        "full_name": "HHAKOBIAN/claudus",
+        "html_url": "https://github.com/HHAKOBIAN/claudus",
+        "stars": 310,
+        "score": 4,
+        "reason": "Claude Code的开源GUI编辑器，支持多代理并行，对AI编码用户有价值。"
+      }
+    ]
   }
 ]
