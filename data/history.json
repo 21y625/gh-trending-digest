@@ -6783,5 +6783,28 @@
         "reason": "Claude Code的开源GUI编辑器，支持多代理并行，对AI编码用户有价值。"
       }
     ]
+  },
+  {
+    "date": "2026-12-31",
+    "type": "daily",
+    "count": 2,
+    "repos": [
+      {
+        "id": 1518415022,
+        "full_name": "DeadInternetStudios/wet-pixels",
+        "html_url": "https://github.com/DeadInternetStudios/wet-pixels",
+        "stars": 2781,
+        "score": 4,
+        "reason": "像素艺术工具包，支持动态光照和天气，对游戏开发者有实用价值"
+      },
+      {
+        "id": 1515741845,
+        "full_name": "anomalyco/switchblade",
+        "html_url": "https://github.com/anomalyco/switchblade",
+        "stars": 965,
+        "score": 4,
+        "reason": "跨平台原生键盘启动器，功能明确，开发者效率工具"
+      }
+    ]
   }
 ]
