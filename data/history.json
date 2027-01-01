@@ -6806,5 +6806,28 @@
         "reason": "跨平台原生键盘启动器，功能明确，开发者效率工具"
       }
     ]
+  },
+  {
+    "date": "2027-01-01",
+    "type": "daily",
+    "count": 2,
+    "repos": [
+      {
+        "id": 1517313547,
+        "full_name": "ai-forever/Kandinsky3D",
+        "html_url": "https://github.com/ai-forever/Kandinsky3D",
+        "stars": 451,
+        "score": 4,
+        "reason": "图像转3D生成模型，含PBR材质，AI领域有价值"
+      },
+      {
+        "id": 1517050653,
+        "full_name": "sunmodza/picgrep",
+        "html_url": "https://github.com/sunmodza/picgrep",
+        "stars": 334,
+        "score": 4,
+        "reason": "Rust本地图像搜索工具，支持OCR/CLIP，对Agent实用"
+      }
+    ]
   }
 ]
