@@ -6829,5 +6829,44 @@
         "reason": "Rust本地图像搜索工具，支持OCR/CLIP，对Agent实用"
       }
     ]
+  },
+  {
+    "date": "2027-01-02",
+    "type": "daily",
+    "count": 4,
+    "repos": [
+      {
+        "id": 1517932807,
+        "full_name": "AffPapa/Kaban",
+        "html_url": "https://github.com/AffPapa/Kaban",
+        "stars": 1271,
+        "score": 4,
+        "reason": "Mac 多配置文件浏览器，隔离 cookie/代理，实用性强"
+      },
+      {
+        "id": 1519318164,
+        "full_name": "chayanforyou/OpenScanner",
+        "html_url": "https://github.com/chayanforyou/OpenScanner",
+        "stars": 666,
+        "score": 4,
+        "reason": "开源离线文档扫描器，跨平台实用"
+      },
+      {
+        "id": 1519139744,
+        "full_name": "di404/lvdou-tts",
+        "html_url": "https://github.com/di404/lvdou-tts",
+        "stars": 575,
+        "score": 4,
+        "reason": "89KB 离线中文 TTS，浏览器运行，实用"
+      },
+      {
+        "id": 1518844339,
+        "full_name": "ogentoai/bloodstat",
+        "html_url": "https://github.com/ogentoai/bloodstat",
+        "stars": 456,
+        "score": 4,
+        "reason": "轻量 PostHog 替代品，兼容 SDK，实用"
+      }
+    ]
   }
 ]
